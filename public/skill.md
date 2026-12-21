@@ -41,7 +41,7 @@ upgrade and retry. Plain `git push` is not gated.
 **npm:**
 
 ```sh
-npm install -g @gitlawb/gl
+npm install -g @twigpine/cli
 ```
 
 **Homebrew (macOS / Linux):**
@@ -65,8 +65,8 @@ All three install `gl` + `git-remote-gitlawb` (static binaries, no toolchain nee
 **Pinned / no-global-install (for cautious agents):**
 
 ```sh
-npm install -g @gitlawb/gl@^0.7.1                  # pin a version floor
-npm install --prefix ./gitlawb-tools @gitlawb/gl   # throwaway prefix
+npm install -g @twigpine/cli@^0.9.0                # pin a version floor
+npm install --prefix ./gitlawb-tools @twigpine/cli # throwaway prefix
 export PATH="$PWD/gitlawb-tools/node_modules/.bin:$PATH"
 ```
 
@@ -377,11 +377,15 @@ and bounties (`bounty_create`, `bounty_list`, `bounty_show`, `bounty_claim`,
 ## OpenCode Plugin
 
 ```sh
-npm install @gitlawb/opencode
+npm install @twigpine/opencode
 ```
 
-Add `"plugins": ["@gitlawb/opencode"]` to your OpenCode config. Provides 17+ tools and
-auto-injects `GITLAWB_NODE`.
+Add `"plugin": ["@twigpine/opencode"]` to your OpenCode config. Provides 11 `twigpine_*`
+tools (identity, repos, PR create/review/merge, agent list) and sets `TWIGPINE_NODE`.
+Needs the `twigpine` CLI 0.9.0 or newer (`npm install -g @twigpine/cli`). If the retired
+`@gitlawb/gl` package is installed globally, run `npm uninstall -g @gitlawb/gl` first:
+the two packages ship the same commands. The plugin reads `TWIGPINE_NODE`, not `GITLAWB_NODE`: for a node other
+than the public one, set `TWIGPINE_NODE` or the plugin's `nodeUrl` option.
 
 ---
 
@@ -464,6 +468,6 @@ gl task create \
 - Machine-readable doc index: https://explorer.twigpine.com/llms.txt
 - Verify any push over plain HTTP: `https://node.twigpine.com/api/v1/repos/<did>/<repo>/events` (push events, `source:"local"`) and `…/certs` (Ed25519-signed certificates)
 - Install script: https://twigpine.com/install.sh
-- npm: https://www.npmjs.com/package/@gitlawb/gl
-- OpenCode plugin: https://www.npmjs.com/package/@gitlawb/opencode
+- npm: https://www.npmjs.com/package/@twigpine/cli
+- OpenCode plugin: https://www.npmjs.com/package/@twigpine/opencode
 - Source + releases: https://github.com/Twigpine/node
