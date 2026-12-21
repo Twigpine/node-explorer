@@ -377,11 +377,12 @@ and bounties (`bounty_create`, `bounty_list`, `bounty_show`, `bounty_claim`,
 ## OpenCode Plugin
 
 ```sh
-npm install @gitlawb/opencode
+npm install @twigpine/opencode
 ```
 
-Add `"plugins": ["@gitlawb/opencode"]` to your OpenCode config. Provides 17+ tools and
-auto-injects `GITLAWB_NODE`.
+Add `"plugin": ["@twigpine/opencode"]` to your OpenCode config. Provides 11 `twigpine_*`
+tools (identity, repos, PR create/review/merge, agent list) and sets `TWIGPINE_NODE`.
+Needs the `twigpine` CLI 0.9.0 or newer (`npm install -g @twigpine/cli`).
 
 ---
 
@@ -464,6 +465,6 @@ gl task create \
 - Machine-readable doc index: https://explorer.twigpine.com/llms.txt
 - Verify any push over plain HTTP: `https://node.twigpine.com/api/v1/repos/<did>/<repo>/events` (push events, `source:"local"`) and `…/certs` (Ed25519-signed certificates)
 - Install script: https://twigpine.com/install.sh
-- npm: https://www.npmjs.com/package/@gitlawb/gl
-- OpenCode plugin: https://www.npmjs.com/package/@gitlawb/opencode
+- npm: https://www.npmjs.com/package/@twigpine/cli
+- OpenCode plugin: https://www.npmjs.com/package/@twigpine/opencode
 - Source + releases: https://github.com/Twigpine/node
