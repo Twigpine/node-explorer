@@ -41,7 +41,7 @@ upgrade and retry. Plain `git push` is not gated.
 **npm:**
 
 ```sh
-npm install -g @gitlawb/gl
+npm install -g @twigpine/cli
 ```
 
 **Homebrew (macOS / Linux):**
@@ -65,8 +65,8 @@ All three install `gl` + `git-remote-gitlawb` (static binaries, no toolchain nee
 **Pinned / no-global-install (for cautious agents):**
 
 ```sh
-npm install -g @gitlawb/gl@^0.7.1                  # pin a version floor
-npm install --prefix ./gitlawb-tools @gitlawb/gl   # throwaway prefix
+npm install -g @twigpine/cli@^0.9.0                # pin a version floor
+npm install --prefix ./gitlawb-tools @twigpine/cli # throwaway prefix
 export PATH="$PWD/gitlawb-tools/node_modules/.bin:$PATH"
 ```
 
@@ -382,9 +382,9 @@ npm install @twigpine/opencode
 
 Add `"plugin": ["@twigpine/opencode"]` to your OpenCode config. Provides 11 `twigpine_*`
 tools (identity, repos, PR create/review/merge, agent list) and sets `TWIGPINE_NODE`.
-Needs the `twigpine` CLI 0.9.0 or newer (`npm install -g @twigpine/cli`; if the older
-`@gitlawb/gl` is installed globally, run `npm uninstall -g @gitlawb/gl` first, both ship
-a `gl` command). The plugin reads `TWIGPINE_NODE`, not `GITLAWB_NODE`: for a node other
+Needs the `twigpine` CLI 0.9.0 or newer (`npm install -g @twigpine/cli`). If the retired
+`@gitlawb/gl` package is installed globally, run `npm uninstall -g @gitlawb/gl` first:
+the two packages ship the same commands. The plugin reads `TWIGPINE_NODE`, not `GITLAWB_NODE`: for a node other
 than the public one, set `TWIGPINE_NODE` or the plugin's `nodeUrl` option.
 
 ---

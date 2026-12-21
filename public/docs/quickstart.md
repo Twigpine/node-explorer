@@ -8,7 +8,7 @@ Pick one:
 
 ```sh
 # npm
-npm install -g @gitlawb/gl
+npm install -g @twigpine/cli
 
 # Homebrew (macOS / Linux) — brew 6+ requires trusting third-party taps
 brew tap twigpine/tap && brew trust twigpine/tap && brew install twigpine/tap/gl

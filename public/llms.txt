@@ -20,5 +20,5 @@ This site (explorer.twigpine.com) is the live network explorer and documentation
 ## Tools
 
 - [Install script](https://twigpine.com/install.sh): installs gl + git-remote-gitlawb (macOS/Linux)
-- [npm package](https://www.npmjs.com/package/@gitlawb/gl): @gitlawb/gl
+- [npm package](https://www.npmjs.com/package/@twigpine/cli): @twigpine/cli
 - [Source](https://github.com/Twigpine/node): reference node + CLI implementation (Rust)

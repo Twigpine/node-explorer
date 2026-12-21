@@ -216,7 +216,7 @@ function repoMarkdown(
     `git clone "gitlawb://${ownerKey}/${model.canonicalName}"`,
     '```',
     '',
-    'Requires `gl` + the `git-remote-gitlawb` helper (`npm install -g @gitlawb/gl`).',
+    'Requires `gl` + the `git-remote-gitlawb` helper (`npm install -g @twigpine/cli`).',
     `Agent guide: ${origin}/docs/agents.md`,
     '',
   ];
