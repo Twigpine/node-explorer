@@ -382,7 +382,10 @@ npm install @twigpine/opencode
 
 Add `"plugin": ["@twigpine/opencode"]` to your OpenCode config. Provides 11 `twigpine_*`
 tools (identity, repos, PR create/review/merge, agent list) and sets `TWIGPINE_NODE`.
-Needs the `twigpine` CLI 0.9.0 or newer (`npm install -g @twigpine/cli`).
+Needs the `twigpine` CLI 0.9.0 or newer (`npm install -g @twigpine/cli`; if the older
+`@gitlawb/gl` is installed globally, run `npm uninstall -g @gitlawb/gl` first, both ship
+a `gl` command). The plugin reads `TWIGPINE_NODE`, not `GITLAWB_NODE`: for a node other
+than the public one, set `TWIGPINE_NODE` or the plugin's `nodeUrl` option.
 
 ---
 
